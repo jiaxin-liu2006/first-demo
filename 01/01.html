@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>抖音解决方案</title>
+    <style>
+        /* 全局初始化 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* 清除 li 默认圆点 */
+        li {
+            list-style: none;
+        }
+
+        body {
+            background-color: #f5f6f7; /* 增加一点浅灰背景，让白色盒子更明显，不需要可删 */
+        }
+
+        /* 外层大盒子 */
+        .box {
+            margin: 50px auto;
+            width: 1200px;
+            height: 418px;
+            /* 修改边框为浅灰色，更贴合原图 */
+            border: 1px solid #e5e5e5; 
+            border-radius: 10px;
+            background-color: #fff;
+        }
+
+        /* ul 作为 flex 父容器 */
+        .box ul {
+            display: flex;
+            flex-wrap: wrap;          
+            justify-content: space-between;   
+            align-content: space-between;    
+            padding: 60px 80px; /* 调整内边距，使四周留白更均匀 */
+            height: 418px;
+        }
+
+        /* 每一个列表项 */
+        .box ul li {
+            width: 480px; /* 调整宽度，配合 space-between 自动产生中间间距 */
+            height: 88px;
+            /* 去除粉色调试背景 */
+            background-color: transparent; 
+            /* 内部图标 + 文字垂直居中 */
+            display: flex;
+            align-items: center;
+        }
+
+        /* 图片容器 */
+        .pic {
+            margin-right: 20px;
+            width: 60px;  /* 固定图标宽度 */
+            height: 60px; /* 固定图标高度 */
+            flex-shrink: 0; /* 防止图标被挤压 */
+        }
+
+        /* 限制图片大小 */
+        .pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        /* 文字内容区 */
+        .content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* 标题文字 */
+        h3 {
+            font-size: 18px;
+            font-weight: 400;
+            color: #333;
+            margin-bottom: 8px; /* 增加标题与描述的间距 */
+        }
+        
+        /* 描述文字 */
+        p {
+            font-size: 13px;
+            color: #999;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <ul>
+            <li>
+                <div class="pic">
+                    <!-- 注意：请确保 images 文件夹下的 svg 图片与你实际对应的图标一致 -->
+                    <img src="./1.svg" alt="一键发布多端">
+                </div>
+                <div class="content">
+                    <h3>一键发布多端</h3>
+                    <p>发布视频到抖音短视频、西瓜视频及今日头条</p>
+                </div>
+            </li>
+            <li>
+                <div class="pic">
+                    <img src="./2.svg" alt="管理视频内容">
+                </div>
+                <div class="content">
+                    <h3>管理视频内容</h3>
+                    <p>支持修改已发布稿件状态和实时查询视频审核状态</p>
+                </div>
+            </li>
+            <li>
+                <div class="pic">
+                    <img src="./3.svg" alt="发布携带组件">
+                </div>
+                <div class="content">
+                    <h3>发布携带组件</h3>
+                    <p>支持分享内容携带小程序、地理位置信息等组件，扩展内容及突出地域性</p>
+                </div>
+            </li>
+            <li>
+                <div class="pic">
+                    <img src="./4.svg" alt="数据评估分析">
+                </div>
+                <div class="content">
+                    <h3>数据评估分析</h3>
+                    <p>获取视频在对应产品内的数据表现、获取抖音热点，及时进行表现评估</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
